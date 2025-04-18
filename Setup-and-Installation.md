@@ -20,8 +20,8 @@ Before setting up the MealGen application, ensure you have the following install
 Clone the repository from GitHub:
 
 ```bash
-git clone https://github.com/PhantomOffKanagawa/graduate_project_v.git
-cd graduate_project_v
+git clone https://github.com/PhantomOffKanagawa/MealGen.git
+cd MealGen
 ```
 
 ## Backend Setup

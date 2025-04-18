@@ -5,11 +5,13 @@ This document explains the organization and structure of the MealGen codebase, w
 ## Root Project Structure
 
 ```
-graduate_project_v/
+MealGen/
+├── MealGen.wiki/         # Submodule of MealGen wiki
 ├── graduate_frontend/    # Next.js frontend application
 ├── graduate_backend/     # Node.js GraphQL backend
-├── docs/                 # Project documentation
-├── README.md             # Project overview and setup instructions
+├── .gitignore            # Git ignore file
+├── .gitmodules           # Git submodule file
+└── README.md             # Project overview and setup instructions
 ```
 
 ## Frontend Structure (`graduate_frontend/`)
@@ -57,10 +59,12 @@ graduate_frontend/
 │   │   └── mealPlanService.ts              # Meal plan API functions
 │   └── utils/                              # Utility functions and theme configuration
 │       └── theme.ts                        # Material UI theme configuration
+├── .env.temp                               # Environment variables template
+├── .eslintrc.json                          # ESLint configuration
+├── .prettierignore                         # Prettier configuration
 ├── next.config.ts                          # Next.js configuration
 ├── package.json                            # Dependencies and scripts
-├── tsconfig.json                           # TypeScript configuration
-└── README.md                               # Frontend-specific documentation
+└── tsconfig.json                           # TypeScript configuration
 ```
 
 ## Backend Structure (`graduate_backend/`)
@@ -88,9 +92,10 @@ graduate_backend/
 ├── docs/                # Backend documentation
 │   ├── data-setup.md                # Data model setup guide
 │   └── live-update.md               # Real-time update system guide
+├── .env.temp            # Environment variables template
+├── .prettierignore      # Prettier configuration
 ├── index.js             # Main application entry point
-├── package.json         # Dependencies and scripts
-└── README.md            # Backend-specific documentation
+└── package.json         # Dependencies and scripts
 ```
 
 ## Key File Responsibilities
