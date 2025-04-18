@@ -27,6 +27,8 @@
 ## 🎨 Frontend
 - [Frontend Architecture](./Frontend-Architecture) *(Coming Soon)*
 - [State Management](./State-Management)
-- [Component System](./Component-System) *(Coming Soon)*
-- [API Integration](./API-Integration) *(Coming Soon)*
+- [Component System](./Component-System)
+- [API Integration](./API-Integration)
 - [Drag and Drop System](./Drag-and-Drop-System) *(Coming Soon)*
+
+‎ 

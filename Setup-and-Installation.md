@@ -1,6 +1,7 @@
 # Setup and Installation
 
-This document provides detailed instructions for setting up the MealGen development environment.
+This document provides detailed instructions for setting up the MealGen development environment. \
+You can either manually run the backend and frontend servers or use Docker for a more streamlined setup.
 
 ## Prerequisites
 
@@ -109,9 +110,73 @@ The application will be available at `http://localhost:3000`.
 
 For full stack development, you'll need to run both the backend and frontend servers simultaneously. You can do this by opening two terminal windows, one for each server.
 
-## Environment Setup Tips
+## Alternative Options
+
+### Using Docker (Recommended)
+
+MealGen includes Docker configuration for easy setup and deployment. This approach containerizes the application and its dependencies, ensuring consistency across different environments.
+
+#### Prerequisites for Docker Setup
+
+- **Docker** installed on your system
+- **Docker Compose** installed on your system
+
+#### Running with Docker Compose
+
+1. Clone the repository and navigate to the project directory:
+
+```bash
+git clone https://github.com/PhantomOffKanagawa/MealGen.git
+cd MealGen
+```
+
+2. Start the application stack (MongoDB, backend, and frontend):
+
+```bash
+docker-compose up -d
+```
+
+This command will:
+- Build the Docker images for the backend and frontend
+- Start the MongoDB container
+- Connect all services through a Docker network
+- Map the necessary ports to your host machine
+
+3. Access the application:
+   - Frontend: http://localhost:3000
+   - GraphQL API: http://localhost:4000/graphql
+   - MongoDB: mongodb://localhost:27017 (accessible from your host machine)
+
+4. View logs from the containers:
+
+```bash
+docker-compose logs -f
+```
+
+5. Stop the application:
+
+```bash
+docker-compose down
+```
+
+6. Rebuild the containers after making changes to the code:
+
+```bash
+docker-compose build
+docker-compose up -d
+```
+
+> [!TIP]
+> By default the volume binds are commented out so data may not be persisted. \
+> If you uncomment the docker volumes to mount your code into the containers, most changes will be reflected without rebuilding. However, if you change the dependencies or Dockerfiles, you'll need to rebuild.
+
+> [!NOTE]
+> The Docker setup automatically configures environment variables for the services in the docker-compose.yml file. You don't need to manually create .env files when using Docker.
 
 ### MongoDB Atlas (Optional)
+
+> [!NOTE]
+> You can connect this to both a manually ran MealGen backend or the Docker setup.
 
 If you prefer using MongoDB Atlas instead of a local MongoDB instance:
 
@@ -119,6 +184,7 @@ If you prefer using MongoDB Atlas instead of a local MongoDB instance:
 2. Create a new cluster
 3. Get your connection string
 4. Update the `MONGODB_URL` in your `.env` file
+5. If using Docker, update the `MONGODB_URI` environment variable in the docker-compose.yml file
 
 ## Troubleshooting Common Issues
 
