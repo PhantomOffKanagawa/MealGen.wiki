@@ -83,6 +83,9 @@ cd ../graduate_frontend
 yarn install
 ```
 
+> [!TIP]
+> You can run `yarn prettier` to format the code in the frontend or backend directory. This is useful for maintaining code quality and consistency.
+
 ### Environment Configuration
 
 Create a `.env` file in the frontend directory with the following variables:
