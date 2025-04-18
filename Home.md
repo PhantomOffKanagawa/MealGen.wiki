@@ -8,6 +8,9 @@ MealGen is a comprehensive meal planning and nutrition tracking application buil
 
 ## Documentation Sections
 
+### Development and Installation
+- [Setup and Installation](./Setup-and-Installation) - How to set up the development environment
+
 ### Architecture and Overview
 - [System Architecture](./Architecture) - High-level overview of the system architecture
 - [Project Structure](./Project-Structure) - Explanation of project organization and file structure
@@ -24,9 +27,6 @@ MealGen is a comprehensive meal planning and nutrition tracking application buil
 - TODO: [Component System](./Component-System) - Organization and reuse of UI components
 - TODO: [API Integration](./API-Integration) - How the frontend communicates with the backend
 - TODO: [Drag and Drop System](./Drag-and-Drop-System) - Implementation of the interactive drag-and-drop functionality
-
-### Development and Installation
-- [Setup and Installation](./Setup-and-Installation) - How to set up the development environment
 
 ## Key Takeaways
 
