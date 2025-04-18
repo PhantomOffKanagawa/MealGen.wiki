@@ -10,6 +10,7 @@ MealGen is a comprehensive meal planning and nutrition tracking application buil
 
 ### Development and Installation
 - [Setup and Installation](./Setup-and-Installation) - How to set up the development environment
+- [Learning Resources](./Learning-Resources) - Useful resources for learning about the technologies used in this project
 
 ### Architecture and Overview
 - [System Architecture](./Architecture) - High-level overview of the system architecture

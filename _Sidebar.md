@@ -11,6 +11,8 @@
 ## 🏠 Getting Started
 - [Home](./Home)
 - [Setup and Installation](./Setup-and-Installation)
+- [Learning Resources](./Learning-Resources)
+- [Development Notes](./Development-Notes)
 
 ## 🏗️ Architecture
 - [System Architecture](./Architecture)
