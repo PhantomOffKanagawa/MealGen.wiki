@@ -9,24 +9,24 @@ MealGen is a comprehensive meal planning and nutrition tracking application buil
 ## Documentation Sections
 
 ### Architecture and Overview
-- [System Architecture](./Architecture.md) - High-level overview of the system architecture
-- [Project Structure](./Project-Structure.md) - Explanation of project organization and file structure
+- [System Architecture](./Architecture) - High-level overview of the system architecture
+- [Project Structure](./Project-Structure) - Explanation of project organization and file structure
 
 ### Backend Systems
-- [Data Model Implementation](./Data-Model-Implementation.md) - How MongoDB and Mongoose are used to define data models
-- [GraphQL API Implementation](./GraphQL-API-Implementation.md) - How the GraphQL API is built and structured
-- [Authentication System](./Authentication-System.md) - How user authentication works
-- [Real-time Updates](./Real-time-Updates.md) - Implementation of real-time data synchronization
+- [Data Model Implementation](./Data-Model-Implementation) - How MongoDB and Mongoose are used to define data models
+- [GraphQL API Implementation](./GraphQL-API-Implementation) - How the GraphQL API is built and structured
+- [Authentication System](./Authentication-System) - How user authentication works
+- [Real-time Updates](./Real-time-Updates) - Implementation of real-time data synchronization
 
 ### Frontend Systems
-- TODO: [Frontend Architecture](./Frontend-Architecture.md) - Overview of the Next.js frontend structure
-- [State Management](./State-Management.md) - How application state is managed
-- TODO: [Component System](./Component-System.md) - Organization and reuse of UI components
-- TODO: [API Integration](./API-Integration.md) - How the frontend communicates with the backend
-- TODO: [Drag and Drop System](./Drag-and-Drop-System.md) - Implementation of the interactive drag-and-drop functionality
+- TODO: [Frontend Architecture](./Frontend-Architecture) - Overview of the Next.js frontend structure
+- [State Management](./State-Management) - How application state is managed
+- TODO: [Component System](./Component-System) - Organization and reuse of UI components
+- TODO: [API Integration](./API-Integration) - How the frontend communicates with the backend
+- TODO: [Drag and Drop System](./Drag-and-Drop-System) - Implementation of the interactive drag-and-drop functionality
 
 ### Development and Installation
-- [Setup and Installation](./Setup-and-Installation.md) - How to set up the development environment
+- [Setup and Installation](./Setup-and-Installation) - How to set up the development environment
 
 ## Key Takeaways
 
