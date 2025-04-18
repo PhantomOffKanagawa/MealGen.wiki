@@ -6,11 +6,12 @@ This document explains the organization and structure of the MealGen codebase, w
 
 ```
 MealGen/
-├── MealGen.wiki/         # Submodule of MealGen wiki
 ├── graduate_frontend/    # Next.js frontend application
 ├── graduate_backend/     # Node.js GraphQL backend
+├── MealGen.wiki/         # Submodule of MealGen wiki
 ├── .gitignore            # Git ignore file
 ├── .gitmodules           # Git submodule file
+├── docker-compose.yml    # Docker configuration
 └── README.md             # Project overview and setup instructions
 ```
 
@@ -62,6 +63,7 @@ graduate_frontend/
 ├── .env.temp                               # Environment variables template
 ├── .eslintrc.json                          # ESLint configuration
 ├── .prettierignore                         # Prettier configuration
+├── Dockerfile                              # Docker configuration
 ├── next.config.ts                          # Next.js configuration
 ├── package.json                            # Dependencies and scripts
 └── tsconfig.json                           # TypeScript configuration
@@ -88,12 +90,15 @@ graduate_backend/
 │   └── UserModel.js                 # User database model
 ├── utils/               # Utility functions
 │   ├── env.js                       # Environment configuration
-│   └── pubsub.js                    # PubSub for GraphQL subscriptions
+│   ├── pubsub.js                    # PubSub for GraphQL subscriptions
+│   └── seedDatabase.js              # Database seeding script
 ├── docs/                # Backend documentation
 │   ├── data-setup.md                # Data model setup guide
 │   └── live-update.md               # Real-time update system guide
 ├── .env.temp            # Environment variables template
 ├── .prettierignore      # Prettier configuration
+├── docker-entrypoint.sh # Docker entrypoint script to seed database
+├── Dockerfile           # Docker configuration
 ├── index.js             # Main application entry point
 └── package.json         # Dependencies and scripts
 ```

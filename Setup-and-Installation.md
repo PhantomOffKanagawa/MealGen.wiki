@@ -3,6 +3,11 @@
 This document provides detailed instructions for setting up the MealGen development environment. \
 You can either manually run the backend and frontend servers or use Docker for a more streamlined setup.
 
+> [!NOTE]
+> The reccomended setup is to use Docker. \
+> This ensures that all dependencies are containerized and reduces the risk of version conflicts. \
+> [Here](./Setup-and-Installation#using-docker-recommended) are the instructions for running the application from Docker.
+
 ## Prerequisites
 
 Before setting up the MealGen application, ensure you have the following installed:
@@ -110,7 +115,7 @@ The application will be available at `http://localhost:3000`.
 
 For full stack development, you'll need to run both the backend and frontend servers simultaneously. You can do this by opening two terminal windows, one for each server.
 
-## Alternative Options
+## Additional Configuration
 
 ### Using Docker (Recommended)
 
@@ -167,8 +172,11 @@ docker-compose up -d
 ```
 
 > [!TIP]
-> By default the volume binds are commented out so data may not be persisted. \
+> By default the volume binds are commented out so data may not be persisted on build. \
 > If you uncomment the docker volumes to mount your code into the containers, most changes will be reflected without rebuilding. However, if you change the dependencies or Dockerfiles, you'll need to rebuild.
+
+> [!TIP]
+> By default the docker will seed the database with sample data.
 
 > [!NOTE]
 > The Docker setup automatically configures environment variables for the services in the docker-compose.yml file. You don't need to manually create .env files when using Docker.
@@ -185,6 +193,29 @@ If you prefer using MongoDB Atlas instead of a local MongoDB instance:
 3. Get your connection string
 4. Update the `MONGODB_URL` in your `.env` file
 5. If using Docker, update the `MONGODB_URI` environment variable in the docker-compose.yml file
+
+### Seed Data
+
+If you want to seed your database with initial data, you can use the `seedDatabase.js` script located in the `graduate_backend` directory. This script will populate your MongoDB database with sample data. \
+If the `CLEAR_DATA` environment variable is set to `true`, the script will clear the database before seeding it.
+
+> [!TIP]
+> You can also run the `seedDatabase.js` script with `yarn seed` in the backend directory. \
+> Additionally the backend Dockerfile is configured to run the seed script when the container starts if the `SEED` environment variable is set to `true`.
+
+### ESLint and Prettier
+
+To ensure code quality and consistency, it's recommended to use ESLint and Prettier in your project. Follow these steps to use them:
+
+#### ESLint
+
+- On the fronted ESLint is configured to run with the `yarn lint` command. \
+  You can also set up your IDE to run ESLint on save.
+- On the backend, ESLint is not configured
+
+#### Prettier
+- On the frontend & Backend, Prettier is configured to run with the `yarn prettier` command. \
+  You can also set up your IDE to run Prettier on save.
 
 ## Troubleshooting Common Issues
 

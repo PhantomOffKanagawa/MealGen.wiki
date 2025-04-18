@@ -4,7 +4,7 @@ This document explains how the MealGen frontend communicates with the backend Gr
 
 ## Overview
 
-MealGen uses Apollo Client to integrate with the GraphQL API, providing a robust mechanism for data fetching, mutations, and real-time updates through subscriptions. This approach enables type-safe API interactions and efficient data caching.
+MealGen uses Apollo Client to integrate with the GraphQL API, providing a robust mechanism for data fetching, mutations, and real-time updates through subscriptions. This approach enables type-safe API interactions and efficient data caching. Dedicated service files abstract the API operations, keeping the components clean and focused on rendering.
 
 ## Apollo Client Setup
 

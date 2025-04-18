@@ -6,6 +6,76 @@ This document explains how state is managed in the MealGen application.
 
 MealGen uses a hybrid approach to state management, combining React's Context API with Apollo Client's cache for GraphQL data. This approach provides a clean, efficient way to handle both application state and server data.
 
+## State Management Levels
+
+State management in MealGen is handled at different levels:
+
+### 1. Global State
+
+Global state is managed using React Context:
+
+```tsx
+// context/AuthContext.tsx
+import { createContext, useContext, useState, useEffect, ReactNode } from "react";
+
+// Defines the structure of the AuthContext
+interface AuthContextType {
+  user: User | null; // Provides user data to context
+  loading: boolean; // Indicates if the authentication state is being loaded
+  login: (email: string, password: string) => Promise<void>;
+  register: (
+    name: string,
+    email: string,
+    password: string,
+    age?: number,
+  ) => Promise<void>;
+  logout: () => void;
+  error: string | null;
+}
+
+// Create the AuthContext using createContext
+const AuthContext = createContext<AuthContextType | undefined>(undefined);
+
+// Custom hook to use the AuthContext
+export function useAuth() {
+  const context = useContext(AuthContext); // Get the AuthContext
+  if (context === undefined) {
+    throw new Error("useAuth must be used within an AuthProvider"); // Throw an error if useAuth is used outside of an AuthProvider
+  }
+  return context; // Return the AuthContext
+}
+
+export function AuthProvider({ children }: { children: ReactNode }) {
+  // Context implementation
+}
+```
+
+### 2. Page-level State
+
+Individual pages manage their own state for:
+- Data fetched from the API
+- High level UI state management like form visibility
+- Current edit/selected items
+
+```tsx
+// State in page component
+const [meals, setMeals] = useState<Meal[]>([]);
+const [ingredients, setIngredients] = useState<Ingredient[]>([]);
+const [currentMeal, setCurrentMeal] = useState<Meal>(defaultMeal);
+const [isEditing, setIsEditing] = useState(false);
+const [openForm, setOpenForm] = useState(false);
+```
+
+### 3. Component State
+
+UI components maintain their own internal state when needed:
+
+```tsx
+// Internal component state
+const [selectedIngredientId, setSelectedIngredientId] = useState("");
+const [selectedQuantity, setSelectedQuantity] = useState(1);
+```
+
 ## React Context API
 
 The application uses React Context API for managing application-wide state that isn't tied directly to server data, such as:

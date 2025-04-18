@@ -600,6 +600,12 @@ The full workflow for real-time updates follows these steps:
    fetchData();
    ```
 
+## Realtime "Live Edit" Mode
+
+The "Live Edit" mode allows users to see real-time updates as they make changes to their meal plans. This is achieved by having a debounced save every 1500 milliseconds.
+
+As this is only used on the meal planning page, you can find more details in the [DnD Meal Plan System](./Drag-and-Drop-System) documentation.
+
 ## Testing
 
 To test the real-time update system:

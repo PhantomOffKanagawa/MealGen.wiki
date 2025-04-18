@@ -23,11 +23,11 @@ MealGen is a comprehensive meal planning and nutrition tracking application buil
 - [Real-time Updates](./Real-time-Updates) - Implementation of real-time data synchronization
 
 ### Frontend Systems
-- TODO: [Frontend Architecture](./Frontend-Architecture) - Overview of the Next.js frontend structure
+- [Frontend Architecture](./Frontend-Architecture) - Overview of the Next.js frontend structure
 - [State Management](./State-Management) - How application state is managed
 - [Component System](./Component-System) - Organization and reuse of UI components
 - [API Integration](./API-Integration) - How the frontend communicates with the backend
-- TODO: [Drag and Drop System](./Drag-and-Drop-System) - Implementation of the interactive drag-and-drop functionality
+- [DnD Meal Plan System](./Drag-and-Drop-System) - Implementation of the interactive meal plan with drag-and-drop functionality
 
 ## Key Takeaways
 

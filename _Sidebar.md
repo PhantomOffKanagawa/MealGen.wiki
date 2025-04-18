@@ -25,10 +25,10 @@
 - [Real-time Updates](./Real-time-Updates)
 
 ## 🎨 Frontend
-- [Frontend Architecture](./Frontend-Architecture) *(Coming Soon)*
+- [Frontend Architecture](./Frontend-Architecture)
 - [State Management](./State-Management)
 - [Component System](./Component-System)
 - [API Integration](./API-Integration)
-- [Drag and Drop System](./Drag-and-Drop-System) *(Coming Soon)*
+- [DnD Meal Plan System](./Drag-and-Drop-System)
 
 ‎ 
