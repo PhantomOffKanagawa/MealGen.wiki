@@ -4,7 +4,7 @@ This document provides detailed instructions for setting up the MealGen developm
 You can either manually run the backend and frontend servers or use Docker for a more streamlined setup.
 
 > [!NOTE]
-> The reccomended setup is to use Docker. \
+> The recommended setup is to use Docker. \
 > This ensures that all dependencies are containerized and reduces the risk of version conflicts. \
 > [Here](./Setup-and-Installation#using-docker-recommended) are the instructions for running the application from Docker.
 
