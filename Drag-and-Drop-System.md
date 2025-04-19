@@ -60,6 +60,9 @@ const DragDropMealPlanForm: React.FC<DragDropMealPlanFormProps> = ({
   const [mealPlanOrder, setMealPlanOrder] = useState<string[]>([]);
   const [itemQuantities, setItemQuantities] = useState<ItemQuantities>({});
   
+  // Use a ref for tracking the need to recalculate nutrition
+  const needsNutritionUpdate = useRef(false);
+
   // Nutritional tracking
   const [totalNutrition, setTotalNutrition] = useState({
     calories: 0, protein: 0, carbs: 0, fat: 0, price: 0,
@@ -145,8 +148,8 @@ export function Item({
   const { ref, isDragging } = useSortable({
     id,
     index,
-    type: "item",
-    accept: "item",
+    type: type,
+    accept: ["ingredient", "meal"],
     group: column,
   });
 
@@ -178,6 +181,10 @@ Key features of the `Item` component:
 3. **Nutritional Display** - Shows calories, macros, and price information
 4. **Visual Drag Feedback** - Special styling while being dragged
 5. **Optimized Performance** - Uses debouncing to prevent excessive updates
+
+> [!NOTE]
+> The `Item` component is what dnd-kit calls scrollable. This means it is both a draggable and droppable component. It can be used to drag items from one column to another or reorder items within the same column.
+> This is a powerful feature of dnd-kit that allows for complex interactions in a single component but requires careful management of state and events to ensure a smooth user experience.
 
 ## Data Flow and State Management
 
@@ -262,6 +269,11 @@ The MealGen drag and drop system includes several advanced UX features:
    />
    ```
 
+> [!NOTE]
+> The drag and drop system was one of the last things finished for the project deadline. \
+> This is because bugs were common, hard to catch, and harder to solve. \
+> I had to refactor the code multiple times to get it to work as intended and still be performant.
+
 ## Group Management
 
 A unique feature of MealGen's drag and drop system is the ability to create, rename, and delete custom groups:
@@ -334,6 +346,9 @@ const calculateGroupNutrition = (groupId: string) => {
   );
 };
 ```
+
+> [!NOTE]
+> Nutrition calculation is only done during certain events to avoid performance issues.
 
 ## Integration with Real-time Updates
 
