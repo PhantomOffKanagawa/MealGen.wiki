@@ -135,10 +135,16 @@ git clone https://github.com/PhantomOffKanagawa/MealGen.git
 cd MealGen
 ```
 
-2. Start the application stack (MongoDB, backend, and frontend):
+2. Build the application stack (MongoDB, backend, and frontend)
 
 ```bash
-docker-compose up -d
+docker compose build
+```
+
+3. Start the application stack:
+
+```bash
+docker compose up -d
 ```
 
 This command will:
