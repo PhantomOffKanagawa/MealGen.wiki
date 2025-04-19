@@ -203,6 +203,10 @@ If the `CLEAR_DATA` environment variable is set to `true`, the script will clear
 > You can also run the `seedDatabase.js` script with `yarn seed` in the backend directory. \
 > Additionally the backend Dockerfile is configured to run the seed script when the container starts if the `SEED` environment variable is set to `true`.
 
+> [!IMPORTANT]
+> Example users with dummy data are included in the seed script. \
+> These include `john@example.com`, `jane@example.com`, and `admin@example.com` all with the password `password123`.
+
 ### ESLint and Prettier
 
 To ensure code quality and consistency, it's recommended to use ESLint and Prettier in your project. Follow these steps to use them:
