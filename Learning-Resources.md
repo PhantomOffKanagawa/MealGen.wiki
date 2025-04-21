@@ -23,7 +23,7 @@ This document provides a curated list of resources for understanding the technol
 
 ### MongoDB & Mongoose
 
-[!NOTE]
+> [!NOTE]
 > MongoDB was super easy to use as it fits well with the JSON paradigm and Mongoose made it even easier to work with MongoDB. Both Atlas and a local docker instance were used for development and both were essentially plug and play.
 
 - [MongoDB Documentation](https://docs.mongodb.com/) - Official documentation
